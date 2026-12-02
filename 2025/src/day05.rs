@@ -9,7 +9,7 @@ pub fn main() {
     let mut ingredients = vec![];
     for line in input.lines() {
         if line.is_empty() {
-            return;
+            continue;
         }
         if let Some((start, end)) = line.split_once("-") {
             let start = start.parse::<u64>().unwrap();
