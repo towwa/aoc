@@ -1,12 +1,10 @@
 use std::cmp::max;
 use std::collections::HashMap;
-use std::fs;
 
 pub fn main() {
     let mut silver = 0;
     let mut gold: u64 = 0;
-    let mut input = fs::read_to_string("6").unwrap();
-    // let mut input = fs::read_to_string("6.1").unwrap();
+    let mut input = crate::input(6);
     let mut numbers = vec![];
     let mut numbers_raw = vec![];
     let mut max_col_len = vec![];

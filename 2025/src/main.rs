@@ -11,6 +11,18 @@ mod day10;
 mod day11;
 mod day12;
 
+/// Reads `inputs/DD.txt`, or `inputs/DD.exN.txt` when `AOC_EX=N` is set.
+pub fn input(day: u8) -> String {
+    let name = match std::env::var("AOC_EX") {
+        Ok(n) => format!("{day:02}.ex{n}.txt"),
+        Err(_) => format!("{day:02}.txt"),
+    };
+    let path = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+        .join("inputs")
+        .join(name);
+    std::fs::read_to_string(&path).unwrap_or_else(|e| panic!("{}: {e}", path.display()))
+}
+
 // mod day19;
 fn main() {
     let args: Vec<String> = std::env::args().collect();

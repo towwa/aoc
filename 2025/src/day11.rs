@@ -4,14 +4,11 @@ use std::cmp::min;
 use std::collections::HashMap;
 use std::collections::HashSet;
 use std::collections::VecDeque;
-use std::fs;
 
 pub fn main() {
     let mut silver = 0;
     let mut gold = 0;
-    let input = fs::read_to_string("11").unwrap();
-    // let input = fs::read_to_string("11.1").unwrap();
-    // let input = fs::read_to_string("11.2").unwrap();
+    let input = crate::input(11);
 
     let mut graph = HashMap::new();
     // count number of paths from you to out

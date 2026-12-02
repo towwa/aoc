@@ -1,7 +1,6 @@
 use std::cmp::max;
 use std::cmp::min;
 use std::collections::HashMap;
-use std::fs;
 
 #[derive(Debug)]
 struct Slab {
@@ -30,8 +29,7 @@ fn slab_contains(slab: &Slab, y1: i64, y2: i64) -> bool {
 pub fn main() {
     let mut silver = 0;
     let mut gold: u64 = 0;
-    let input = fs::read_to_string("9").unwrap();
-    // let input = fs::read_to_string("9.1").unwrap();
+    let input = crate::input(9);
     let lines = input.lines().collect::<Vec<_>>();
     let points = lines
         .iter()

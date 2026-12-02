@@ -1,5 +1,4 @@
 use regex::Regex;
-use std::fs;
 
 const EPS: f64 = 1e-7;
 
@@ -179,8 +178,7 @@ fn voltage_matches(
 }
 
 pub fn main() {
-    let input = fs::read_to_string("10").unwrap();
-    // let input = fs::read_to_string("10.1").unwrap();
+    let input = crate::input(10);
 
     let re_state = Regex::new(r"\[([.#]+)\]").unwrap();
     let re_buttons = Regex::new(r"\(([^)]+)\)").unwrap();

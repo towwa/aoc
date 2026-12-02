@@ -1,6 +1,5 @@
 use std::cmp::Reverse;
 use std::collections::HashSet;
-use std::fs;
 
 #[derive(Clone)]
 struct Variant {
@@ -18,9 +17,7 @@ struct Region {
 }
 
 pub fn main() {
-    let use_sample = std::env::var("AOC_USE_SAMPLE").is_ok();
-    let filename = if use_sample { "12.1" } else { "12" };
-    let input = fs::read_to_string(filename).expect("unable to read input file");
+    let input = crate::input(12);
 
     let (raw_shapes, regions) = parse_input(&input);
     if raw_shapes.is_empty() || regions.is_empty() {

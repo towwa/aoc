@@ -2,15 +2,13 @@ use std::cmp::max;
 use std::collections::HashMap;
 use std::collections::HashSet;
 use std::collections::VecDeque;
-use std::fs;
 
 pub fn main() {
     let mut silver = 0;
     let mut gold: u64 = 0;
     let mut beam = (0, 0);
     let mut splitters = HashSet::new();
-    let input = fs::read_to_string("7").unwrap();
-    // let input = fs::read_to_string("7.1").unwrap();
+    let input = crate::input(7);
     let (n, m) = (input.lines().count(), input.lines().next().unwrap().len());
     input.lines().enumerate().for_each(|(i, line)| {
         line.chars().enumerate().for_each(|(j, ch)| {

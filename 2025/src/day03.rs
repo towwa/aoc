@@ -1,13 +1,10 @@
 use std::cmp::max;
 use std::collections::HashMap;
-use std::fs;
 
 pub fn main() {
     let mut silver = 0;
     let mut gold = 0;
-    let input = fs::read_to_string("3");
-    // let input = fs::read_to_string("3.1");
-    let input = input.unwrap();
+    let input = crate::input(3);
     let input = input.strip_suffix("\n").unwrap();
     input.lines().for_each(|line| {
         let cur = line

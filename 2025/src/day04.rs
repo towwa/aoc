@@ -1,12 +1,10 @@
 use std::cmp::max;
 use std::collections::HashMap;
-use std::fs;
 
 pub fn main() {
     let mut silver = 0;
     let mut gold = 0;
-    let input = fs::read_to_string("4").unwrap();
-    // let input = fs::read_to_string("4.1").unwrap();
+    let input = crate::input(4);
     let mut grid = input
         .lines()
         .map(|line| line.chars().collect::<Vec<char>>())

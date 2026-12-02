@@ -3,13 +3,11 @@ use std::cmp::min;
 use std::collections::HashMap;
 use std::collections::HashSet;
 use std::collections::VecDeque;
-use std::fs;
 
 pub fn main() {
     let mut silver = 0;
     let mut gold: u64 = 0;
-    let input = fs::read_to_string("8").unwrap();
-    let input = fs::read_to_string("8.1").unwrap();
+    let input = crate::input(8);
     let mut boxes = Vec::new();
     for line in input.lines() {
         let fields = line

@@ -1,6 +1,5 @@
-use std::fs;
 pub fn main() {
-    let lines = fs::read_to_string("1").unwrap();
+    let lines = crate::input(1);
     const MOD: i64 = 100;
     let mut start: i64 = 50;
     let mut silver = 0;

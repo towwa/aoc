@@ -1,9 +1,7 @@
-use std::fs;
 pub fn main() {
     let mut silver = 0;
     let mut gold = 0;
-    let input = fs::read_to_string("2");
-    let input = input.unwrap();
+    let input = crate::input(2);
     let input = input.strip_suffix("\n").unwrap();
     input.split(",").for_each(|pair| {
         let mut nums = pair.split("-").flat_map(|n| n.parse::<u64>());

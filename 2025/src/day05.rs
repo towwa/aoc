@@ -1,12 +1,10 @@
 use std::cmp::max;
 use std::collections::HashMap;
-use std::fs;
 
 pub fn main() {
     let mut silver = 0;
     let mut gold: u64 = 0;
-    let input = fs::read_to_string("5").unwrap();
-    // let input = fs::read_to_string("5.1").unwrap();
+    let input = crate::input(5);
     let mut ranges = vec![];
     let mut ingredients = vec![];
     for line in input.lines() {
